@@ -22,8 +22,8 @@ html,body{margin:0;background:var(--bg);color:var(--txt);font-family:Inter,syste
 a{color:inherit}
 .wrap{max-width:440px;margin:0 auto;min-height:100vh;display:flex;flex-direction:column;background:var(--card)}
 .bar{height:6px;background:var(--red)}
-.cover{position:relative;height:170px;background:#000 url(van.jpg) center 60%/cover}
-.cover:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,14,16,.1),rgba(20,20,24,1))}
+.cover{position:relative;height:190px;background:#000 url(vans.jpg) 20% 40%/cover}
+.cover:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,20,24,0) 45%,rgba(20,20,24,1))}
 .langs{position:absolute;top:12px;right:12px;z-index:2;display:flex;gap:6px}
 .langs button{font:600 12px Inter,sans-serif;background:rgba(0,0,0,.55);color:#fff;border:1px solid rgba(255,255,255,.25);border-radius:20px;padding:6px 10px;min-height:32px;cursor:pointer}
 .langs button[aria-pressed=true]{background:var(--red);border-color:var(--red)}
@@ -57,7 +57,7 @@ footer a{color:#B8BAC0}
 <body>
 <main class="wrap">
 <div class="bar"></div>
-<div class="cover" role="img" aria-label="Van PACA RIDES">
+<div class="cover" role="img" aria-label="La flotte de vans PACA RIDES au lever du soleil">
 <div class="langs" role="group" aria-label="Langue">
 <button type="button" data-l="fr" aria-pressed="true">FR</button>
 <button type="button" data-l="en" aria-pressed="false">EN</button>

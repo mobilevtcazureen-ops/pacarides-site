@@ -144,6 +144,7 @@ var nav=(navigator.language||"fr").slice(0,2);setLang(saved||(T[nav]?nav:"fr"));
 document.getElementById("share").addEventListener("click",function(){var u="https://pacarides.com/carte/";
 if(navigator.share){navigator.share({title:"PACA RIDES — Khaled ABID",url:u}).catch(function(){})}
 else if(navigator.clipboard){navigator.clipboard.writeText(u).then(function(){var s=document.querySelector("#share span");s.textContent=T[lang].copied;setTimeout(function(){s.textContent=T[lang].share},2000)})}});
+if('serviceWorker' in navigator){addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))}
 </script>
 </body>
 </html>

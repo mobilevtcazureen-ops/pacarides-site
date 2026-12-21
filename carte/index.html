@@ -33,8 +33,9 @@ h1{margin:6px 0 0;font:800 24px Montserrat,sans-serif}
 .sub{font-size:14px;color:var(--mute);line-height:1.45}
 .stars{font-size:14px}
 .stars a{color:var(--mute);text-decoration:none}
-.nums{display:flex;flex-direction:column;gap:4px;font-size:14px}
-.nums span{color:#8E9097}
+.nums{align-self:stretch;display:grid;grid-template-columns:auto 1fr;column-gap:14px;row-gap:6px;font-size:15px;text-align:start;margin-top:6px;padding:12px 14px;border:1px solid var(--line);border-radius:12px}
+.nums .l{color:#8E9097}
+.nums a{font-variant-numeric:tabular-nums;font-weight:600;text-decoration:none;direction:ltr;unicode-bidi:isolate}
 .btns{padding:18px 22px 0;display:flex;flex-direction:column;gap:10px}
 .b{text-decoration:none;min-height:52px;border-radius:14px;background:var(--btn);color:var(--txt);font:600 15px Inter,sans-serif;display:flex;align-items:center;justify-content:center;gap:9px;border:0;cursor:pointer;width:100%}
 .b svg{width:19px;height:19px;flex:none}
@@ -70,8 +71,8 @@ footer a{color:#B8BAC0}
 <div class="sub t"><span data-t="role">Founder &amp; Managing Director · PACA RIDES</span><br>Premium Private Chauffeur · French Riviera</div>
 <div class="stars">★★★★★ <a href="https://www.tripadvisor.fr/Attraction_Review-g187234-d14949903-Reviews-Vtc_Azureen-Nice_French_Riviera_Cote_d_Azur_Provence_Alpes_Cote_d_Azur.html" target="_blank" rel="noopener"><span data-t="reviews">5,0 · 69 avis Tripadvisor</span></a></div>
 <div class="nums">
-<div><span class="t" data-t="disp">Dispatch</span> · <a href="tel:+33633315456">+33 6 33 31 54 56</a></div>
-<div><span class="t" data-t="drv">Chauffeur Khaled</span> · <a href="tel:+33689569440">+33 6 89 56 94 40</a></div>
+<span class="l t" data-t="disp">Dispatch</span><a href="tel:+33633315456">+33 6 33 31 54 56</a>
+<span class="l t" data-t="drv">Chauffeur Khaled</span><a href="tel:+33689569440">+33 6 89 56 94 40</a>
 </div>
 </div>
 

@@ -1,8 +1,9 @@
 BEGIN:VCARD
 VERSION:3.0
 N:ABID;Khaled;;;
-FN:Khaled ABID
+FN:PACA RIDES
 ORG:PACA RIDES
+X-ABShowAs:COMPANY
 TITLE:Founder & Managing Director · Premium Private Chauffeur
 item1.TEL;TYPE=WORK,VOICE,pref:+33633315456
 item1.X-ABLabel:Dispatch PACA RIDES

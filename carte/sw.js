@@ -1,4 +1,4 @@
-const C='pr-carte-v1';
+const C='pr-carte-v2';
 const FILES=['./','./index.html','./logo.png','./vans.jpg','./qr-pacarides-carte.png','./pacarides.vcf','./manifest.webmanifest'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>n!==C).map(n=>caches.delete(n)))).then(()=>self.clients.claim()))});
